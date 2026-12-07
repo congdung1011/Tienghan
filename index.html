@@ -1,0 +1,540 @@
+<html lang="vi"><head><style>
+@font-face {
+  font-family: "Optimistic";
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url("/fonts/OptimisticAI_VF_Optimized.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Optimistic Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/OptimisticMono_W_TextRegular.woff2") format("woff2");
+}
+:where(html) {
+  font-family: "Optimistic", system-ui, sans-serif;
+}
+:where(code, pre, kbd, samp) {
+  font-family: "Optimistic Mono", ui-monospace, monospace;
+}
+
+  html,body{overscroll-behavior:none;overscroll-behavior-y:none;touch-action:pan-x pan-y pinch-zoom;}
+  body{overflow-x:hidden;}
+  #home,#examWrap,#resultWrap{overscroll-behavior:contain;overscroll-behavior-y:contain;}
+  .wrap,.card{overscroll-behavior:contain;}
+</style><style>
+@font-face {
+  font-family: "Optimistic";
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url("/fonts/OptimisticAI_VF_Optimized.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Optimistic Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/OptimisticMono_W_TextRegular.woff2") format("woff2");
+}
+:where(html) {
+  font-family: "Optimistic", system-ui, sans-serif;
+}
+:where(code, pre, kbd, samp) {
+  font-family: "Optimistic Mono", ui-monospace, monospace;
+}
+</style><style>
+@font-face {
+  font-family: "Optimistic";
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url("/fonts/OptimisticAI_VF_Optimized.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Optimistic Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/OptimisticMono_W_TextRegular.woff2") format("woff2");
+}
+:where(html) {
+  font-family: "Optimistic", system-ui, sans-serif;
+}
+:where(code, pre, kbd, samp) {
+  font-family: "Optimistic Mono", ui-monospace, monospace;
+}
+</style><style>
+@font-face {
+  font-family: "Optimistic";
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url("/fonts/OptimisticAI_VF_Optimized.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Optimistic Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/OptimisticMono_W_TextRegular.woff2") format("woff2");
+}
+:where(html) {
+  font-family: "Optimistic", system-ui, sans-serif;
+}
+:where(code, pre, kbd, samp) {
+  font-family: "Optimistic Mono", ui-monospace, monospace;
+}
+</style><style>
+@font-face {
+  font-family: "Optimistic";
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url("/fonts/OptimisticAI_VF_Optimized.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Optimistic Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/OptimisticMono_W_TextRegular.woff2") format("woff2");
+}
+:where(html) {
+  font-family: "Optimistic", system-ui, sans-serif;
+}
+:where(code, pre, kbd, samp) {
+  font-family: "Optimistic Mono", ui-monospace, monospace;
+}
+</style><style>
+@font-face {
+  font-family: "Optimistic";
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url("/fonts/OptimisticAI_VF_Optimized.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Optimistic Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/OptimisticMono_W_TextRegular.woff2") format("woff2");
+}
+:where(html) {
+  font-family: "Optimistic", system-ui, sans-serif;
+}
+:where(code, pre, kbd, samp) {
+  font-family: "Optimistic Mono", ui-monospace, monospace;
+}
+</style><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover">
+<title>TOPIK I - Luyện Đề Thi Thật</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,Arial,sans-serif;background:#f4f6fb;color:#111;overflow-x:hidden}
+a{color:inherit}button{cursor:pointer;font:inherit}
+header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid #ddd;padding:10px 12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.wrap{max-width:1180px;margin:0 auto;padding:14px}
+.card{background:#fff;border:1px solid #e3e6ef;border-radius:18px;padding:16px;margin-bottom:14px}
+.hero{background:#0f2a5c;color:#fff;border-radius:22px;padding:22px}
+.hero .badge{background:#ffd83d;color:#111;padding:6px 12px;border-radius:999px;font-weight:800;display:inline-block}
+.exam{display:none}.exam.on{display:block}
+.grid{display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:800px){.grid{grid-template-columns:1fr 1fr}}
+@media(min-width:1100px){.grid{grid-template-columns:190px 1fr 1fr}}
+img{max-width:100%;height:auto;display:block;border-radius:10px;background:#fff}
+.palette{display:grid;grid-template-columns:repeat(auto-fit,minmax(44px,1fr));gap:6px}
+.palette button{padding:8px 2px;border:1px solid #ccc;border-radius:10px;background:#f8f9ff;font-weight:800}
+.palette button.done{background:#d9f7e5;border-color:#16a34a}.palette button.now{outline:3px solid #2563eb}
+.q{border:1px solid #e3e6ef;border-radius:14px;padding:12px;margin:10px 0;background:#fff}
+.opts{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(100%,120px),1fr))}
+.opts button{width:100%;min-width:0;padding:12px 6px;border:2px solid #cbd5e1;border-radius:12px;background:#f1f5f9;font-weight:800}
+.opts button.sel{background:#2563eb;color:#fff;border-color:#2563eb}
+.btn{padding:12px 16px;border:0;border-radius:12px;background:#2563eb;color:#fff;font-weight:800}
+.btn2{padding:12px 16px;border:1px solid #ccc;border-radius:12px;background:#fff;font-weight:800}
+.badge2{background:#ffe8a3;padding:4px 10px;border-radius:999px;font-weight:800}
+.ok{color:#15803d;font-weight:800}.bad{color:#dc2626;font-weight:800}
+.explain{background:#fff7e6;border:1px solid #facc15;border-radius:12px;padding:12px;margin-top:8px}
+table{width:100%;border-collapse:collapse}td,th{border-bottom:1px solid #eee;padding:8px;text-align:left}
+.hidden{display:none}
+.audioBox{position:sticky;top:60px;z-index:9;background:#0f2a5c;color:#fff;border-radius:14px;padding:12px;margin-bottom:12px}
+.audioBox audio{width:100%}
+.homeSplit{display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:800px){.homeSplit{grid-template-columns:1fr 1fr}}
+.homeSplit .card{margin:0}
+</style></head><body>
+<header id="topbar"><b>TOPIK I</b><span id="topExamLabel">Đề 35 • Đọc • 31→70</span><span class="badge2">BẢN MỚI - ĐÃ ĐỦ 31→70</span><span style="margin-left:auto"></span><button class="btn2" onclick="backHome()">🏠 Trang chủ</button><span id="timer" style="color:#dc2626;font-weight:900;font-size:20px;background:#fee2e2;padding:8px 12px;border-radius:10px;white-space:nowrap">00:00</span><button class="btn" onclick="submitAll()">Nộp bài</button></header>
+<div class="wrap" id="home">
+<div class="hero"><span class="badge">✅ BẢN MỚI - ĐÃ ĐỦ 31→70 • 40 CÂU • 100 ĐIỂM • 16 CỤM</span><h1 style="font-size:clamp(28px,6vw,52px);line-height:1.05">Đọc đề gốc,<br>chấm như thi thật.</h1><p>Câu 31–70 hiện đúng ảnh đề gốc. Mỗi cụm dùng chung một đề bài sẽ hiện cùng lúc trên một trang.</p><p><b>⏱ Không giới hạn • Phần Đọc</b> • 40 câu • Tối đa 100 điểm</p></div>
+<div class="homeSplit"><div class="card"><b>📖 PHẦN ĐỌC — giữ nguyên như cũ</b><br><b>Đề 35</b> — 제35회 한국어능력시험 I B형 - Đọc<br><span id="textStatus" style="display:block;font-size:12px;color:#666">⚠️ Thiếu file: text/text35.txt, text/text36.txt, text/text37.txt, text/text41.txt, text/text47.txt, text/text52.txt, text/text60.txt, text/text64.txt, text/text83.txt, text/text91.txt, text/text96.txt, text/text102.txt — các đề còn lại vẫn làm được bình thường.</span><span id="prog">Đã làm 0/40 câu (Đề 35)</span><br><br><button class="btn" onclick="startExam('de35')">Vào làm Đề 35</button> <button class="btn" onclick="startExam('de36')">Vào làm Đề 36</button> <button class="btn" onclick="startExam('de37')">Vào làm Đề 37</button> <button class="btn" onclick="startExam('de41')">Vào làm Đề 41</button> <button class="btn" onclick="startExam('de47')">Vào làm Đề 47</button> <button class="btn" onclick="startExam('de52')">Vào làm Đề 52</button> <button class="btn" onclick="startExam('de60')">Vào làm Đề 60</button> <button class="btn" onclick="startExam('de64')">Vào làm Đề 64</button> <button class="btn" onclick="startExam('de83')">Vào làm Đề 83</button> <button class="btn" onclick="startExam('de91')">Vào làm Đề 91</button> <button class="btn" onclick="startExam('de96')">Vào làm Đề 96</button> <button class="btn" onclick="startExam('de102')">Vào làm Đề 102</button></div>
+<div class="card" style="border:2px solid #0f2a5c"><b>🎧 PHẦN NGHE — mới</b><br>Nghe file trong thư mục nghe/ (vd nghe/35.aac)<code>35.m4a</code> qua Google Drive (đề 35, không cần up file) → làm câu 1→30. Ảnh trong <code>Anh nghe/de35/</code>, đáp án trong <code>text1/nghe35.txt</code> (cùng định dạng JSON như file text đọc). Nếu chưa có file <code>ngheXX.txt</code> thì bài nghe sẽ báo chưa tải được, cứ chép file vào là chạy.<br><br><span id="ngheStatus" style="display:block;font-size:12px;color:#666"></span><br><button class="btn" onclick="startExam('de35','nghe')">🎧 Nghe Đề 35</button> <button class="btn" onclick="startExam('de36','nghe')">🎧 Nghe Đề 36</button> <button class="btn" onclick="startExam('de37','nghe')">🎧 Nghe Đề 37</button> <button class="btn" onclick="startExam('de41','nghe')">🎧 Nghe Đề 41</button> <button class="btn" onclick="startExam('de47','nghe')">🎧 Nghe Đề 47</button> <button class="btn" onclick="startExam('de52','nghe')">🎧 Nghe Đề 52</button> <button class="btn" onclick="startExam('de60','nghe')">🎧 Nghe Đề 60</button> <button class="btn" onclick="startExam('de64','nghe')">🎧 Nghe Đề 64</button> <button class="btn" onclick="startExam('de83','nghe')">🎧 Nghe Đề 83</button> <button class="btn" onclick="startExam('de91','nghe')">🎧 Nghe Đề 91</button> <button class="btn" onclick="startExam('de96','nghe')">🎧 Nghe Đề 96</button> <button class="btn" onclick="startExam('de102','nghe')">🎧 Nghe Đề 102</button><p style="font-size:12px;color:#666">Cách thêm đề nghe mới: chép <code>nghe/38.m4a</code> + ảnh vào <code>Anh nghe/de38/</code> + file <code>text1/nghe38.txt</code>, rồi thêm đề vào mảng <code>EXAMS</code> như phần đọc là tự có nút nghe.</p></div></div>
+<div class="card"><b>Danh sách đề</b><ul><li>Đề 35 — Có đề ✅</li><li>Đề 36 — Có đề 31-70 ✅ <button class="btn" onclick="startExam('de36')">Vào làm Đề 36</button></li><li>Đề 37 — Có đề 31-70 ✅ <button class="btn" onclick="startExam('de37')">Vào làm Đề 37</button> <button class="btn" onclick="startExam('de41')">Vào làm Đề 41</button></li><li>Đề 41 — Có đề 31-70 ✅ <button class="btn" onclick="startExam('de41')">Vào làm Đề 41</button></li><li>Đề 47 — Có đề 31-70 ✅ <button class="btn" onclick="startExam('de47')">Vào làm Đề 47</button> <button class="btn" onclick="startExam('de52')">Vào làm Đề 52</button></li><li>Đề 52 — Có đề 31-70 ✅ <button class="btn" onclick="startExam('de52')">Vào làm Đề 52</button></li><li>Đề 60 — Có đề 31-70 ✅ <button class="btn" onclick="startExam('de60')">Vào làm Đề 60</button></li><li>Đề 64 — Có đề 31-70 ✅ <button class="btn" onclick="startExam('de64')">Vào làm Đề 64</button> <button class="btn" onclick="startExam('de83')">Vào làm Đề 83</button> <button class="btn" onclick="startExam('de91')">Vào làm Đề 91</button></li><li>Đề 96 — Có đề 31-70 ✅ <button class="btn" onclick="startExam('de96')">Vào làm Đề 96</button></li></ul><p><b>Cách thêm đề mới:</b> tạo thư mục <code>anh/de38/</code>, copy ảnh vào đó, rồi thêm 1 đề vào mảng <code>EXAMS</code> ở cuối file <code>index.html</code>. Không cần sửa các đề cũ.</p></div>
+</div>
+<div class="wrap exam" id="examWrap"><div class="audioBox hidden" id="audioBox"><b id="audioTitle">🎧 Nghe</b> <span id="audioFile" style="font-size:12px;opacity:.8"></span><audio id="audioPlayer" controls preload="metadata" playsinline></audio><iframe id="drivePlayer" class="hidden" src="" style="width:100%;height:80px;border:0;border-radius:10px;background:#000" allow="autoplay"></iframe><div id="driveNote" class="hidden" style="font-size:12px;margin-top:6px">Nếu khung trên không phát được, bấm <a href="https://drive.google.com/file/d/1AJr8DJA8Xe2LRSxeW7plJ2aGCJZQYUQt/view" target="_blank" style="color:#ffd83d;text-decoration:underline">Mở file Drive gốc</a> rồi quay lại.</div><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px"><button class="btn2" onclick="seekAudio(-10)">⏪ -10s</button><button class="btn2" onclick="seekAudio(10)">+10s ⏩</button><button class="btn2" onclick="setRate(0.75)">0.75x</button><button class="btn2" onclick="setRate(1)">1x</button><button class="btn2" onclick="setRate(1.25)">1.25x</button><span id="audioErr" style="font-size:12px"></span></div></div><div class="card" id="examVerify" style="border:2px solid #2563eb"><b>Đang làm Đề 35</b> — 제35회 한국어능력시험 I B형 - Đọc<br>Text: ❌ CHƯA LOAD ĐƯỢC text/text35.txt (đang dùng đề này nhưng chưa có đáp án)<br>Ảnh cụm này: anh/de35/31-33.jpg<br><span id="imgCheck">❌ ẢNH LỖI (0/1 load được) — kiểm tra thư mục anh/de35/</span></div><div class="grid">
+<div class="card"><b>Phiếu đáp án</b><p style="font-size:12px;color:#666">Xám = chưa làm • Xanh = đã làm</p><div class="palette" id="palette"></div><div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap"><button class="btn2" onclick="showAllExplain()">Xem tất cả giải thích</button><button class="btn2" onclick="backHome()">🏠 Về trang chủ</button></div></div>
+<div class="card" id="imgBox"><h3>Câu 31 – 33</h3><p style="color:#c00">⚠️ Chưa tải được file text của đề này (text/text35.txt) — hãy chép đủ thư mục text/ rồi tải lại trang.</p></div>
+<div class="card"><div id="qBox"></div><div id="gradeBox"></div><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px"><button class="btn" onclick="gradeCluster()">Chấm cụm này</button><button class="btn2" onclick="nextCluster()">Cụm tiếp →</button><button class="btn2" onclick="prevCluster()">← Cụm trước</button><button class="btn2" onclick="backHome()">🏠 Về trang chủ</button></div></div>
+</div></div>
+<div class="wrap hidden" id="resultWrap"><div class="card"><h2>Kết quả tổng</h2><div id="totalBox"></div><div id="perCluster"></div><button class="btn" onclick="showAllExplain()">Xem tất cả giải thích</button> <button class="btn2" onclick="redo()">Làm lại</button> <button class="btn2" onclick="backHome()">Về trang chủ</button></div><div class="card" id="allExplain"></div><div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px"><button class="btn" onclick="backHome()">🏠 Về trang chủ</button><button class="btn2" onclick="redo()">Làm lại</button></div><p style="font-size:12px;color:#666">Đáp án theo bảng đáp án chính thức của từng đề TOPIK I - Đọc.</p></div>
+<script>
+// ===== CẤU TRÚC ĐỀ - THÊM ĐỀ MỚI CHỈ CẦN THÊM 1 OBJECT NHƯ NÀY =====
+// Mỗi đề: id = tên thư mục trong anh/ , clusters = các cụm, mỗi cụm: label, qs=[câu], imgs=[đường dẫn ảnh]
+const EXAMS=[
+{id:"de35",title:"Đề 35",sub:"제35회 한국어능력시험 I B형 - Đọc",minutes:70,clusters:[
+{label:"Câu 31 – 33",qs:[31,32,33],imgs:["anh/de35/31-33.jpg"]},
+{label:"Câu 34 – 39",qs:[34,35,36,37,38,39],imgs:["anh/de35/34-37.jpg","anh/de35/38-39.jpg"]},
+{label:"Câu 40 – 42",qs:[40,41,42],imgs:["anh/de35/40.jpg","anh/de35/41-42.jpg"]},
+{label:"Câu 43 – 45",qs:[43,44,45],imgs:["anh/de35/43-45.jpg"]},
+{label:"Câu 46 – 48",qs:[46,47,48],imgs:["anh/de35/46-48.jpg"]},
+{label:"Câu 49 – 50",qs:[49,50],imgs:["anh/de35/49-50.jpg"]},
+{label:"Câu 51 – 52",qs:[51,52],imgs:["anh/de35/51-52.jpg"]},
+{label:"Câu 53 – 54",qs:[53,54],imgs:["anh/de35/53-54.jpg"]},
+{label:"Câu 55 – 56",qs:[55,56],imgs:["anh/de35/55-56.jpg"]},
+{label:"Câu 57 – 58",qs:[57,58],imgs:["anh/de35/57-58.jpg"]},
+{label:"Câu 59 – 60",qs:[59,60],imgs:["anh/de35/59-60.jpg"]},
+{label:"Câu 61 – 62",qs:[61,62],imgs:["anh/de35/61-62.jpg"]},
+{label:"Câu 63 – 64",qs:[63,64],imgs:["anh/de35/63-64.jpg"]},
+{label:"Câu 65 – 66",qs:[65,66],imgs:["anh/de35/65-66.jpg"]},
+{label:"Câu 67 – 68",qs:[67,68],imgs:["anh/de35/67-68.jpg"]},
+{label:"Câu 69 – 70",qs:[69,70],imgs:["anh/de35/69-70.jpg"]},
+]},
+{id:"de36",title:"Đề 36",sub:"제36회 한국어능력시험 I B형 - Đọc",minutes:70,clusters:[
+{label:"Câu 31 – 33",qs:[31,32,33],imgs:["anh/de36/31-33.jpg"]},
+{label:"Câu 34 – 39",qs:[34,35,36,37,38,39],imgs:["anh/de36/34-37.jpg","anh/de36/38-40.jpg"]},
+{label:"Câu 40 – 42",qs:[40,41,42],imgs:["anh/de36/38-40.jpg","anh/de36/41-42.jpg"]},
+{label:"Câu 43 – 45",qs:[43,44,45],imgs:["anh/de36/43-45.jpg"]},
+{label:"Câu 46 – 48",qs:[46,47,48],imgs:["anh/de36/46-48.jpg"]},
+{label:"Câu 49 – 50",qs:[49,50],imgs:["anh/de36/49-50.jpg"]},
+{label:"Câu 51 – 52",qs:[51,52],imgs:["anh/de36/51-52.jpg"]},
+{label:"Câu 53 – 54",qs:[53,54],imgs:["anh/de36/53-54.jpg"]},
+{label:"Câu 55 – 56",qs:[55,56],imgs:["anh/de36/55-56.jpg"]},
+{label:"Câu 57 – 58",qs:[57,58],imgs:["anh/de36/57-58.jpg"]},
+{label:"Câu 59 – 60",qs:[59,60],imgs:["anh/de36/59-60.jpg"]},
+{label:"Câu 61 – 62",qs:[61,62],imgs:["anh/de36/61-62.jpg"]},
+{label:"Câu 63 – 64",qs:[63,64],imgs:["anh/de36/63-64.jpg"]},
+{label:"Câu 65 – 66",qs:[65,66],imgs:["anh/de36/65-66.jpg"]},
+{label:"Câu 67 – 68",qs:[67,68],imgs:["anh/de36/67-68.jpg"]},
+{label:"Câu 69 – 70",qs:[69,70],imgs:["anh/de36/69-70.jpg"]},
+]},
+{id:"de37",title:"Đề 37",sub:"제37회 한국어능력시험 I B형 - Đọc",minutes:70,clusters:[
+{label:"Câu 31 – 33",qs:[31,32,33],imgs:["anh/de37/31-33.jpg"]},
+{label:"Câu 34 – 39",qs:[34,35,36,37,38,39],imgs:["anh/de37/34-37.jpg","anh/de37/38-40.jpg"]},
+{label:"Câu 40 – 42",qs:[40,41,42],imgs:["anh/de37/38-40.jpg","anh/de37/41-42.jpg"]},
+{label:"Câu 43 – 45",qs:[43,44,45],imgs:["anh/de37/43-45.jpg"]},
+{label:"Câu 46 – 48",qs:[46,47,48],imgs:["anh/de37/46-48.jpg"]},
+{label:"Câu 49 – 50",qs:[49,50],imgs:["anh/de37/49-50.jpg"]},
+{label:"Câu 51 – 52",qs:[51,52],imgs:["anh/de37/51-52.jpg"]},
+{label:"Câu 53 – 54",qs:[53,54],imgs:["anh/de37/53-54.jpg"]},
+{label:"Câu 55 – 56",qs:[55,56],imgs:["anh/de37/55-56.jpg"]},
+{label:"Câu 57 – 58",qs:[57,58],imgs:["anh/de37/57-58.jpg"]},
+{label:"Câu 59 – 60",qs:[59,60],imgs:["anh/de37/59-60.jpg"]},
+{label:"Câu 61 – 62",qs:[61,62],imgs:["anh/de37/61-62.jpg"]},
+{label:"Câu 63 – 64",qs:[63,64],imgs:["anh/de37/63-64.jpg"]},
+{label:"Câu 65 – 66",qs:[65,66],imgs:["anh/de37/65-66.jpg"]},
+{label:"Câu 67 – 68",qs:[67,68],imgs:["anh/de37/67-68.jpg"]},
+{label:"Câu 69 – 70",qs:[69,70],imgs:["anh/de37/69-70.jpg"]},
+]},
+{id:"de41",title:"Đề 41",sub:"제41회 한국어능력시험 I B형 - Đọc",minutes:70,clusters:[
+{label:"Câu 31 – 33",qs:[31,32,33],imgs:["anh/de41/31-33.jpg"]},
+{label:"Câu 34 – 39",qs:[34,35,36,37,38,39],imgs:["anh/de41/34-37.jpg","anh/de41/38-39.jpg"]},
+{label:"Câu 40 – 42",qs:[40,41,42],imgs:["anh/de41/40.jpg","anh/de41/41-42.jpg"]},
+{label:"Câu 43 – 45",qs:[43,44,45],imgs:["anh/de41/43-45.jpg"]},
+{label:"Câu 46 – 48",qs:[46,47,48],imgs:["anh/de41/46-48.jpg"]},
+{label:"Câu 49 – 50",qs:[49,50],imgs:["anh/de41/49-50.jpg"]},
+{label:"Câu 51 – 52",qs:[51,52],imgs:["anh/de41/51-52.jpg"]},
+{label:"Câu 53 – 54",qs:[53,54],imgs:["anh/de41/53-54.jpg"]},
+{label:"Câu 55 – 56",qs:[55,56],imgs:["anh/de41/55-56.jpg"]},
+{label:"Câu 57 – 58",qs:[57,58],imgs:["anh/de41/57-58.jpg"]},
+{label:"Câu 59 – 60",qs:[59,60],imgs:["anh/de41/59-60.jpg"]},
+{label:"Câu 61 – 62",qs:[61,62],imgs:["anh/de41/61-62.jpg"]},
+{label:"Câu 63 – 64",qs:[63,64],imgs:["anh/de41/63-64.jpg"]},
+{label:"Câu 65 – 66",qs:[65,66],imgs:["anh/de41/65-66.jpg"]},
+{label:"Câu 67 – 68",qs:[67,68],imgs:["anh/de41/67-68.jpg"]},
+{label:"Câu 69 – 70",qs:[69,70],imgs:["anh/de41/69-70.jpg"]},
+]},
+{id:"de47",title:"Đề 47",sub:"제47회 한국어능력시험 I B형 - Đọc",minutes:70,clusters:[
+{label:"Câu 31 – 33",qs:[31,32,33],imgs:["anh/de47/31-33.jpg"]},
+{label:"Câu 34 – 39",qs:[34,35,36,37,38,39],imgs:["anh/de47/34-37.jpg","anh/de47/38-39.jpg"]},
+{label:"Câu 40 – 42",qs:[40,41,42],imgs:["anh/de47/40.jpg","anh/de47/41-42.jpg"]},
+{label:"Câu 43 – 45",qs:[43,44,45],imgs:["anh/de47/43-45.jpg"]},
+{label:"Câu 46 – 48",qs:[46,47,48],imgs:["anh/de47/46-48.jpg"]},
+{label:"Câu 49 – 50",qs:[49,50],imgs:["anh/de47/49-50.jpg"]},
+{label:"Câu 51 – 52",qs:[51,52],imgs:["anh/de47/51-52.jpg"]},
+{label:"Câu 53 – 54",qs:[53,54],imgs:["anh/de47/53-54.jpg"]},
+{label:"Câu 55 – 56",qs:[55,56],imgs:["anh/de47/55-56.jpg"]},
+{label:"Câu 57 – 58",qs:[57,58],imgs:["anh/de47/57-58.jpg"]},
+{label:"Câu 59 – 60",qs:[59,60],imgs:["anh/de47/59-60.jpg"]},
+{label:"Câu 61 – 62",qs:[61,62],imgs:["anh/de47/61-62.jpg"]},
+{label:"Câu 63 – 64",qs:[63,64],imgs:["anh/de47/63-64.jpg"]},
+{label:"Câu 65 – 66",qs:[65,66],imgs:["anh/de47/65-66.jpg"]},
+{label:"Câu 67 – 68",qs:[67,68],imgs:["anh/de47/67-68.jpg"]},
+{label:"Câu 69 – 70",qs:[69,70],imgs:["anh/de47/69-70.jpg"]},
+]},
+{id:"de52",title:"Đề 52",sub:"제52회 한국어능력시험 I B형 - Đọc",minutes:70,clusters:[
+{label:"Câu 31 – 33",qs:[31,32,33],imgs:["anh/de52/31-33.jpg"]},
+{label:"Câu 34 – 39",qs:[34,35,36,37,38,39],imgs:["anh/de52/34-37.jpg","anh/de52/38-39.jpg"]},
+{label:"Câu 40 – 42",qs:[40,41,42],imgs:["anh/de52/40.jpg","anh/de52/41-42.jpg"]},
+{label:"Câu 43 – 45",qs:[43,44,45],imgs:["anh/de52/43-45.jpg"]},
+{label:"Câu 46 – 48",qs:[46,47,48],imgs:["anh/de52/46-48.jpg"]},
+{label:"Câu 49 – 50",qs:[49,50],imgs:["anh/de52/49-50.jpg"]},
+{label:"Câu 51 – 52",qs:[51,52],imgs:["anh/de52/51-52.jpg"]},
+{label:"Câu 53 – 54",qs:[53,54],imgs:["anh/de52/53-54.jpg"]},
+{label:"Câu 55 – 56",qs:[55,56],imgs:["anh/de52/55-56.jpg"]},
+{label:"Câu 57 – 58",qs:[57,58],imgs:["anh/de52/57-58.jpg"]},
+{label:"Câu 59 – 60",qs:[59,60],imgs:["anh/de52/59-60.jpg"]},
+{label:"Câu 61 – 62",qs:[61,62],imgs:["anh/de52/61-62.jpg"]},
+{label:"Câu 63 – 64",qs:[63,64],imgs:["anh/de52/63-64.jpg"]},
+{label:"Câu 65 – 66",qs:[65,66],imgs:["anh/de52/65-66.jpg"]},
+{label:"Câu 67 – 68",qs:[67,68],imgs:["anh/de52/67-68.jpg"]},
+{label:"Câu 69 – 70",qs:[69,70],imgs:["anh/de52/69-70.jpg"]},
+]},
+{id:"de60",title:"Đề 60",sub:"제60회 한국어능력시험 I B형 - Đọc",minutes:70,clusters:[
+{label:"Câu 31 – 33",qs:[31, 32, 33],imgs:["anh/de60/31-33.jpg"]},
+{label:"Câu 34 – 39",qs:[34, 35, 36, 37, 38, 39],imgs:["anh/de60/34-37.jpg","anh/de60/38-39.jpg"]},
+{label:"Câu 40 – 42",qs:[40, 41, 42],imgs:["anh/de60/40.jpg","anh/de60/41-42.jpg"]},
+{label:"Câu 43 – 45",qs:[43, 44, 45],imgs:["anh/de60/43-45.jpg"]},
+{label:"Câu 46 – 48",qs:[46, 47, 48],imgs:["anh/de60/46-48.jpg"]},
+{label:"Câu 49 – 50",qs:[49, 50],imgs:["anh/de60/49-50.jpg"]},
+{label:"Câu 51 – 52",qs:[51, 52],imgs:["anh/de60/51-52.jpg"]},
+{label:"Câu 53 – 54",qs:[53, 54],imgs:["anh/de60/53-54.jpg"]},
+{label:"Câu 55 – 56",qs:[55, 56],imgs:["anh/de60/55-56.jpg"]},
+{label:"Câu 57 – 58",qs:[57, 58],imgs:["anh/de60/57-58.jpg"]},
+{label:"Câu 59 – 60",qs:[59, 60],imgs:["anh/de60/59-60.jpg"]},
+{label:"Câu 61 – 62",qs:[61, 62],imgs:["anh/de60/61-62.jpg"]},
+{label:"Câu 63 – 64",qs:[63, 64],imgs:["anh/de60/63-64.jpg"]},
+{label:"Câu 65 – 66",qs:[65, 66],imgs:["anh/de60/65-66.jpg"]},
+{label:"Câu 67 – 68",qs:[67, 68],imgs:["anh/de60/67-68.jpg"]},
+{label:"Câu 69 – 70",qs:[69, 70],imgs:["anh/de60/69-70.jpg"]},
+]},
+{id:"de64",title:"Đề 64",sub:"제64회 한국어능력시험 I B형 - Đọc",minutes:70,clusters:[
+{label:"Câu 31 – 33",qs:[31, 32, 33],imgs:["anh/de64/31-33.jpg"]},
+{label:"Câu 34 – 39",qs:[34, 35, 36, 37, 38, 39],imgs:["anh/de64/34-37.jpg","anh/de64/38-39.jpg"]},
+{label:"Câu 40 – 42",qs:[40, 41, 42],imgs:["anh/de64/40.jpg","anh/de64/41-42.jpg"]},
+{label:"Câu 43 – 45",qs:[43, 44, 45],imgs:["anh/de64/43-45.jpg"]},
+{label:"Câu 46 – 48",qs:[46, 47, 48],imgs:["anh/de64/46-48.jpg"]},
+{label:"Câu 49 – 50",qs:[49, 50],imgs:["anh/de64/49-50.jpg"]},
+{label:"Câu 51 – 52",qs:[51, 52],imgs:["anh/de64/51-52.jpg"]},
+{label:"Câu 53 – 54",qs:[53, 54],imgs:["anh/de64/53-54.jpg"]},
+{label:"Câu 55 – 56",qs:[55, 56],imgs:["anh/de64/55-56.jpg"]},
+{label:"Câu 57 – 58",qs:[57, 58],imgs:["anh/de64/57-58.jpg"]},
+{label:"Câu 59 – 60",qs:[59, 60],imgs:["anh/de64/59-60.jpg"]},
+{label:"Câu 61 – 62",qs:[61, 62],imgs:["anh/de64/61-62.jpg"]},
+{label:"Câu 63 – 64",qs:[63, 64],imgs:["anh/de64/63-64.jpg"]},
+{label:"Câu 65 – 66",qs:[65, 66],imgs:["anh/de64/65-66.jpg"]},
+{label:"Câu 67 – 68",qs:[67, 68],imgs:["anh/de64/67-68.jpg"]},
+{label:"Câu 69 – 70",qs:[69, 70],imgs:["anh/de64/69-70.jpg"]},
+]},
+{id:"de83",title:"Đề 83",sub:"제83회 한국어능력시험 I B형 - Đọc",minutes:70,clusters:[
+{label:"Câu 31 – 33",qs:[31,32,33],imgs:["anh/de83/31-33.jpg"]},
+{label:"Câu 34 – 39",qs:[34,35,36,37,38,39],imgs:["anh/de83/34-37.jpg","anh/de83/38-40.jpg"]},
+{label:"Câu 40 – 42",qs:[40,41,42],imgs:["anh/de83/40.jpg","anh/de83/41-42.jpg"]},
+{label:"Câu 43 – 45",qs:[43,44,45],imgs:["anh/de83/43-45.jpg"]},
+{label:"Câu 46 – 48",qs:[46,47,48],imgs:["anh/de83/46-48.jpg"]},
+{label:"Câu 49 – 50",qs:[49,50],imgs:["anh/de83/49-50.jpg"]},
+{label:"Câu 51 – 52",qs:[51,52],imgs:["anh/de83/51-52.jpg"]},
+{label:"Câu 53 – 54",qs:[53,54],imgs:["anh/de83/53-54.jpg"]},
+{label:"Câu 55 – 56",qs:[55,56],imgs:["anh/de83/55-56.jpg"]},
+{label:"Câu 57 – 58",qs:[57,58],imgs:["anh/de83/57-58.jpg"]},
+{label:"Câu 59 – 60",qs:[59,60],imgs:["anh/de83/59-60.jpg"]},
+{label:"Câu 61 – 62",qs:[61,62],imgs:["anh/de83/61-62.jpg"]},
+{label:"Câu 63 – 64",qs:[63,64],imgs:["anh/de83/63-64.jpg"]},
+{label:"Câu 65 – 66",qs:[65,66],imgs:["anh/de83/65-66.jpg"]},
+{label:"Câu 67 – 68",qs:[67,68],imgs:["anh/de83/67-68.jpg"]},
+{label:"Câu 69 – 70",qs:[69,70],imgs:["anh/de83/69-70.jpg"]},
+]},
+{id:"de91",title:"Đề 91",sub:"제91회 한국어능력시험 I B형 - Đọc",minutes:70,clusters:[
+{label:"Câu 31 – 33",qs:[31,32,33],imgs:["anh/de91/31-33.jpg"]},
+{label:"Câu 34 – 39",qs:[34,35,36,37,38,39],imgs:["anh/de91/34-37.jpg","anh/de91/38-40.jpg"]},
+{label:"Câu 40 – 42",qs:[40,41,42],imgs:["anh/de91/38-40.jpg","anh/de91/41-42.jpg"]},
+{label:"Câu 43 – 45",qs:[43,44,45],imgs:["anh/de91/43-45.jpg"]},
+{label:"Câu 46 – 48",qs:[46,47,48],imgs:["anh/de91/46-48.jpg"]},
+{label:"Câu 49 – 50",qs:[49,50],imgs:["anh/de91/49-50.jpg"]},
+{label:"Câu 51 – 52",qs:[51,52],imgs:["anh/de91/51-52.jpg"]},
+{label:"Câu 53 – 54",qs:[53,54],imgs:["anh/de91/53-54.jpg"]},
+{label:"Câu 55 – 56",qs:[55,56],imgs:["anh/de91/55-56.jpg"]},
+{label:"Câu 57 – 58",qs:[57,58],imgs:["anh/de91/57-58.jpg"]},
+{label:"Câu 59 – 60",qs:[59,60],imgs:["anh/de91/59-60.jpg"]},
+{label:"Câu 61 – 62",qs:[61,62],imgs:["anh/de91/61-62.jpg"]},
+{label:"Câu 63 – 64",qs:[63,64],imgs:["anh/de91/63-64.jpg"]},
+{label:"Câu 65 – 66",qs:[65,66],imgs:["anh/de91/65-66.jpg"]},
+{label:"Câu 67 – 68",qs:[67,68],imgs:["anh/de91/67-68.jpg"]},
+{label:"Câu 69 – 70",qs:[69,70],imgs:["anh/de91/69-70.jpg"]}
+]},
+{id:"de96",title:"Đề 96",sub:"제96회 한국어능력시험 I B형 - Đọc",minutes:70,clusters:[
+{label:"Câu 31 – 33",qs:[31,32,33],imgs:["anh/de96/31-33.jpg"]},
+{label:"Câu 34 – 39",qs:[34,35,36,37,38,39],imgs:["anh/de96/34-37.jpg","anh/de96/38-39.jpg"]},
+{label:"Câu 40 – 42",qs:[40,41,42],imgs:["anh/de96/40.jpg","anh/de96/41-42.jpg"]},
+{label:"Câu 43 – 45",qs:[43,44,45],imgs:["anh/de96/43-45.jpg"]},
+{label:"Câu 46 – 48",qs:[46,47,48],imgs:["anh/de96/46-48.jpg"]},
+{label:"Câu 49 – 50",qs:[49,50],imgs:["anh/de96/49-50.jpg"]},
+{label:"Câu 51 – 52",qs:[51,52],imgs:["anh/de96/51-52.jpg"]},
+{label:"Câu 53 – 54",qs:[53,54],imgs:["anh/de96/53-54.jpg"]},
+{label:"Câu 55 – 56",qs:[55,56],imgs:["anh/de96/55-56.jpg"]},
+{label:"Câu 57 – 58",qs:[57,58],imgs:["anh/de96/57-58.jpg"]},
+{label:"Câu 59 – 60",qs:[59,60],imgs:["anh/de96/59-60.jpg"]},
+{label:"Câu 61 – 62",qs:[61,62],imgs:["anh/de96/61-62.jpg"]},
+{label:"Câu 63 – 64",qs:[63,64],imgs:["anh/de96/63-64.jpg"]},
+{label:"Câu 65 – 66",qs:[65,66],imgs:["anh/de96/65-66.jpg"]},
+{label:"Câu 67 – 68",qs:[67,68],imgs:["anh/de96/67-68.jpg"]},
+{label:"Câu 69 – 70",qs:[69,70],imgs:["anh/de96/69-70.jpg"]}
+]},
+{id:"de102",title:"Đề 102",sub:"제102회 한국어능력시험 I B형 - Đọc",minutes:70,clusters:[
+{label:"Câu 31 – 33",qs:[31,32,33],imgs:["anh/de102/31-33.jpg"]},
+{label:"Câu 34 – 39",qs:[34,35,36,37,38,39],imgs:["anh/de102/34-37.jpg","anh/de102/38-39.jpg"]},
+{label:"Câu 40 – 42",qs:[40,41,42],imgs:["anh/de102/40.jpg","anh/de102/41-42.jpg"]},
+{label:"Câu 43 – 45",qs:[43,44,45],imgs:["anh/de102/43-45.jpg"]},
+{label:"Câu 46 – 48",qs:[46,47,48],imgs:["anh/de102/46-48.jpg"]},
+{label:"Câu 49 – 50",qs:[49,50],imgs:["anh/de102/49-50.jpg"]},
+{label:"Câu 51 – 52",qs:[51,52],imgs:["anh/de102/51-52.jpg"]},
+{label:"Câu 53 – 54",qs:[53,54],imgs:["anh/de102/53-54.jpg"]},
+{label:"Câu 55 – 56",qs:[55,56],imgs:["anh/de102/55-56.jpg"]},
+{label:"Câu 57 – 58",qs:[57,58],imgs:["anh/de102/57-58.jpg"]},
+{label:"Câu 59 – 60",qs:[59,60],imgs:["anh/de102/59-60.jpg"]},
+{label:"Câu 61 – 62",qs:[61,62],imgs:["anh/de102/61-62.jpg"]},
+{label:"Câu 63 – 64",qs:[63,64],imgs:["anh/de102/63-64.jpg"]},
+{label:"Câu 65 – 66",qs:[65,66],imgs:["anh/de102/65-66.jpg"]},
+{label:"Câu 67 – 68",qs:[67,68],imgs:["anh/de102/67-68.jpg"]},
+{label:"Câu 69 – 70",qs:[69,70],imgs:["anh/de102/69-70.jpg"]},
+]}
+];
+// Đáp án + điểm + giải thích: key = số câu
+
+
+
+let exam=EXAMS[0]; let answers={}; let MODE='doc';
+const NGHE_NUM=id=>id.replace('de','');
+function listenClusters(id){const n=NGHE_NUM(id);const groups=[[1,2,3,4],[5,6],[7,8,9,10],[11,12,13,14],[15,16],[17,18,19,20,21],[22,23,24],[25,26],[27,28],[29,30]];return groups.map(g=>({label:'Câu '+g[0]+' – '+g[g.length-1],qs:g,imgs:['Anh nghe/de'+n+'/'+g[0]+'-'+g[g.length-1]+'.jpg']}));}
+const AUDIO_DRIVE={}; // bo Drive, load tu thu muc nghe/ local
+function audioCandidates(id){ var n=NGHE_NUM(id); var folders=['nghe/','Nghe/']; var exts=['aac','m4a','mp3','wav']; var out=[]; folders.forEach(function(f){ exts.forEach(function(e){ out.push(f+n+'.'+e); }); }); return out; }
+function audioSrc(id){ return audioCandidates(id)[0]; }
+function audioSrcAlt(id){ return audioCandidates(id)[1]; }
+function seekAudio(s){var a=document.getElementById('audioPlayer');if(a)a.currentTime=Math.max(0,a.currentTime+s);}
+function setRate(r){var a=document.getElementById('audioPlayer');if(a)a.playbackRate=r;}
+function stopAudio(){var a=document.getElementById('audioPlayer');if(a){a.pause();} var dp=document.getElementById('drivePlayer'); if(dp && dp.src){ /* giu nguyen de khoi load lai khi chuyen cum, chi dung khi ve trang chu se clear o backHome */ }} 
+ let idx=0, elapsed=0, timerInt=null;
+
+// ===== DỮ LIỆU CHẤM ĐIỂM: nằm trong thư mục text/, KHÔNG nằm trong file này =====
+const TEXT_FILES={de35:"text/text35.txt",de36:"text/text36.txt",de37:"text/text37.txt",de41:"text/text41.txt",de47:"text/text47.txt",de52:"text/text52.txt",de60:"text/text60.txt",de64:"text/text64.txt",de83:"text/text83.txt",de91:"text/text91.txt",de96:"text/text96.txt",de102:"text/text102.txt"};
+const TEXT_FILES_NGHE={de35:"text1/nghe35.txt",de36:"text1/nghe36.txt",de37:"text1/nghe37.txt",de41:"text1/nghe41.txt",de47:"text1/nghe47.txt",de52:"text1/nghe52.txt",de60:"text1/nghe60.txt",de64:"text1/nghe64.txt",de83:"text1/nghe83.txt",de91:"text1/nghe91.txt",de96:"text1/nghe96.txt",de102:"text1/nghe102.txt"};
+let KEYS={},KEY={},KEYS_NGHE={},TEXT_LOADED=false,TEXT_ERROR="";
+async function loadTexts(){
+  const entries = await Promise.all(Object.entries(TEXT_FILES).map(async ([id,url])=>{
+    try{
+      const r = await fetch(url);
+      if(!r.ok) throw new Error("Không tải được "+url+" ("+r.status+")");
+      return [id, await r.json()];
+    }catch(e){
+      console.warn("Thiếu / lỗi file text:", url, e);
+      return [id, null];
+    }
+  }));
+  KEYS = Object.fromEntries(entries.filter(([id,data])=>data));
+  KEY = KEYS[exam.id]||{};
+  const missing = entries.filter(([id,data])=>!data).map(([id])=>TEXT_FILES[id]);
+  const el = document.getElementById("textStatus");
+  if(el){
+    if(missing.length===0){
+      el.textContent = "Đã tải xong dữ liệu chấm điểm (text35 + text36 + text37 + text41 + text47 + text52 + text60 + text64).";
+    }else{
+      el.textContent = "⚠️ Thiếu file: " + missing.join(", ") + " — các đề còn lại vẫn làm được bình thường.";
+    }
+  }
+  TEXT_LOADED = Object.keys(KEYS).length>0;
+  const ngheEntries = await Promise.all(Object.entries(TEXT_FILES_NGHE).map(async ([id,url])=>{const cands=[url]; for(const u of cands){try{const r=await fetch(u); if(!r.ok) continue; return [id,await r.json()];}catch(e){}} return [id,null];}));
+  KEYS_NGHE = Object.fromEntries(ngheEntries.filter(([id,d])=>d));
+  const el2=document.getElementById("ngheStatus"); if(el2){const miss=ngheEntries.filter(([id,d])=>!d).map(([id])=>TEXT_FILES_NGHE[id]); el2.textContent = miss.length? "⚠️ Chưa có file nghe: "+miss.join(", ")+" — chép file text1/ngheXX.txt vào là chạy." : "✅ Đã tải xong dữ liệu chấm điểm phần nghe.";}
+  if(MODE==='nghe') KEY=KEYS_NGHE[exam.id]||{};
+}
+loadTexts();
+const CIRC=["①","②","③","④"];
+function save(){ document.getElementById("prog").textContent="Đã làm "+Object.keys(answers).length+"/"+exam.clusters.reduce((s,c)=>s+c.qs.length,0)+" câu ("+exam.title+")";}
+function verifyExam(){
+  var el=document.getElementById("examVerify"); var top=document.getElementById("topExamLabel");
+  if(top){ top.textContent=exam.title+(MODE==="nghe"?" • Nghe • 1→30":" • Đọc • 31→70"); }
+  if(!el) return;
+  var textFile=(MODE==="nghe"?TEXT_FILES_NGHE[exam.id]:TEXT_FILES[exam.id])||"(không có file text)";
+  var textOk=!!((MODE==="nghe"?KEYS_NGHE:KEYS)[exam.id] && (MODE==="nghe"?KEYS_NGHE:KEYS)[exam.id][exam.clusters[0].qs[0]]);
+  var c=exam.clusters[idx];
+  var imgList=c.imgs.join(", ");
+  el.innerHTML="<b>Đang làm "+exam.title+"</b> — "+exam.sub+"<br>"
+    +"Text: "+(textOk?"✅ ĐÃ LOAD ĐÚNG "+textFile:"❌ CHƯA LOAD ĐƯỢC "+textFile+" (đang dùng đề này nhưng chưa có đáp án)")+"<br>"
+    +"Ảnh cụm này: "+imgList+"<br><span id='imgCheck'>⏳ Đang kiểm tra ảnh...</span>";
+  var ic=document.getElementById("imgCheck"); var done=0, ok=0;
+  if(!c.imgs.length){ ic.textContent="❌ Cụm này không có ảnh"; return; }
+  c.imgs.forEach(function(src){
+    var im=new Image();
+    im.onload=function(){ ok++; done++; if(done==c.imgs.length){ ic.textContent=(ok==c.imgs.length?"✅ ẢNH ĐÃ LOAD ĐÚNG "+exam.title+" ("+ok+"/"+c.imgs.length+")":"❌ CÓ ẢNH LỖI ("+ok+"/"+c.imgs.length+" load được) — kiểm tra thư mục anh/"+exam.id+"/"); } };
+    im.onerror=function(){ done++; if(done==c.imgs.length){ ic.textContent="❌ ẢNH LỖI ("+ok+"/"+c.imgs.length+" load được) — kiểm tra thư mục "+(MODE==="nghe"?"Anh nghe/":"anh/")+exam.id+"/"; } };
+    im.src=src;
+  });
+}
+function render(){
+ verifyExam();
+ const c=exam.clusters[idx];
+ if(!KEY || !KEY[c.qs[0]]){
+   document.getElementById("imgBox").innerHTML="<h3>"+c.label+"</h3><p style='color:#c00'>⚠️ Chưa tải được file text của đề này ("+((MODE==="nghe"?TEXT_FILES_NGHE[exam.id]:TEXT_FILES[exam.id])||"")+") — hãy chép đủ thư mục text/ rồi tải lại trang.</p>";
+   document.getElementById("qBox").innerHTML="";
+   document.getElementById("gradeBox").innerHTML="";
+   document.getElementById("palette").innerHTML="";
+   return;
+ }
+ document.getElementById("imgBox").innerHTML="<h3>"+c.label+"</h3><p style='color:#666'>Ảnh đề gốc</p>"+c.imgs.map(s=>`<img src="${s}" alt="${c.label}">`).join("<br><br>");
+ document.getElementById("qBox").innerHTML=c.qs.map(q=>`<div class="q"><b>Câu ${q}</b> • ${KEY[q][1]} điểm<br><span style="color:#666">Chọn một đáp án trong ảnh đề gốc.</span><div class="opts">${[1,2,3,4].map(o=>`<button class="${answers[q]==o?"sel":""}" onclick="choose(${q},${o})">${CIRC[o-1]} Chọn</button>`).join("")}</div></div>`).join("");
+ document.getElementById("gradeBox").innerHTML="";
+ document.getElementById("palette").innerHTML=exam.clusters.flatMap(cl=>cl.qs).map(q=>`<button class="${answers[q]?"done":""} ${exam.clusters[idx].qs.includes(q)?"now":""}" onclick="goQ(${q})">${q}<br>${answers[q]?CIRC[answers[q]-1]:"—"}</button>`).join("");
+ save();
+}
+function choose(q,o){answers[q]=o; render();}
+function goQ(q){idx=exam.clusters.findIndex(c=>c.qs.includes(q)); render(); window.scrollTo({top:0});}
+function gradeCluster(){
+ const c=exam.clusters[idx];
+ if(!KEY || !KEY[c.qs[0]]){ document.getElementById("gradeBox").innerHTML="<p style='color:#c00'>Chưa tải được file text của đề này, chưa chấm được.</p>"; return; } let got=0, max=0, html="<h3>Kết quả "+c.label+"</h3><p style='color:#666'>Mỗi câu hiện đủ: câu hỏi gốc + 4 đáp án gốc + dịch + giải thích.</p>";
+ c.qs.forEach(q=>{const [ans,pt,stem,o1,o2,o3,o4,trans,ex]=KEY[q]; max+=pt; const mine=answers[q]; const opts=[o1,o2,o3,o4];
+  let head=""; if(!mine){head=`<span class="bad">Chưa chọn</span> • Đáp án đúng ${CIRC[ans-1]} • 0/${pt} điểm`;} else if(mine==ans){got+=pt; head=`<span class="ok">Đúng ✅</span> • Bạn chọn ${CIRC[mine-1]} • ${pt}/${pt} điểm`;} else {head=`<span class="bad">Sai ❌</span> • Bạn chọn ${CIRC[mine-1]} / Đáp án đúng ${CIRC[ans-1]} • 0/${pt} điểm`;}
+  html+=`<div class="q"><b>Câu ${q}</b> — ${head}<div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px;padding:10px;margin-top:8px"><b>📖 Câu hỏi + đoạn văn gốc (tiếng Hàn):</b><br>${stem}<br><br><b>4 đáp án gốc:</b><br>${opts.map((o,i)=>`${CIRC[i]} ${o} ${i+1==ans?"<b>← Đáp án đúng</b>":""}`).join("<br>")}</div>${!trans?"":`<div style="background:#eff6ff;border-radius:10px;padding:10px;margin-top:8px"><b>🇻🇳 Dịch:</b><br>${trans}</div>`}<div class="explain"><b>💡 Giải thích vì sao chọn đáp án này mà không chọn đáp án kia:</b><br>${ex}</div></div>`;
+ });
+ html+=`<p><b>Cụm này: ${got}/${max} điểm</b></p>`; document.getElementById("gradeBox").innerHTML=html;
+}
+function nextCluster(){gradeCluster(); if(idx<exam.clusters.length-1){idx++; render(); window.scrollTo({top:0});} else {submitAll();}}
+function prevCluster(){if(idx>0){idx--; render(); window.scrollTo({top:0});}}
+function startExam(id,mode){ MODE=mode||'doc'; if(id){ var base=EXAMS.find(e=>e.id==id)||exam; if(MODE==='nghe'){ exam={id:base.id,title:base.title,sub:base.sub.replace('Đọc','Nghe'),minutes:40,clusters:listenClusters(base.id)}; KEY=KEYS_NGHE[exam.id]||{}; } else { exam=base; KEY=KEYS[exam.id]||{}; } answers={}; }
+  var ab=document.getElementById('audioBox'); var ap=document.getElementById('audioPlayer');
+  if(MODE==='nghe'){ ab.classList.remove('hidden');
+  var dp=document.getElementById('drivePlayer'); var dn=document.getElementById('driveNote');
+  if(AUDIO_DRIVE[exam.id]){ if(ap){ap.classList.add('hidden');} if(dp){dp.classList.remove('hidden'); dp.src='https://drive.google.com/file/d/1AJr8DJA8Xe2LRSxeW7plJ2aGCJZQYUQt/preview';} if(dn) dn.classList.remove('hidden'); }
+  else { if(ap){ap.classList.remove('hidden');} if(dp){dp.classList.add('hidden'); dp.src='';} if(dn) dn.classList.add('hidden'); } document.getElementById('audioTitle').textContent='🎧 Nghe — '+exam.title; document.getElementById('audioFile').textContent='🎧 '+audioSrc(exam.id)+' (thử .aac → .m4a → .mp3 nếu file đầu không có)'; if(AUDIO_DRIVE[exam.id]){ if(ap){ap.removeAttribute('src'); ap.load();} document.getElementById('audioErr').textContent=''; }
+  else { if(ap){ap.dataset.triedAlt=''; ap.dataset.audioIdx='0'; ap.src=audioSrc(exam.id); ap.load();} document.getElementById('audioErr').textContent=''; } if(ap){ ap.onerror=function(){ var cands=audioCandidates(exam.id); var cur=ap.dataset.audioIdx?parseInt(ap.dataset.audioIdx):0; var next=cur+1; if(next<cands.length){ ap.dataset.audioIdx=String(next); document.getElementById('audioFile').textContent='🎧 Đang thử: '+cands[next]; ap.src=cands[next]; ap.load(); return; } document.getElementById('audioErr').textContent='❌ Không load được nhạc — kiểm tra file trong thư mục nghe/ (vd nghe/35.aac)'; }; } }
+  else { ab.classList.add('hidden'); stopAudio(); }document.getElementById("home").style.display="none"; document.getElementById("examWrap").classList.add("on"); document.getElementById("resultWrap").classList.add("hidden"); idx=0; render(); elapsed=0; document.getElementById("timer").textContent="00:00"; if(timerInt){clearInterval(timerInt);} timerInt=setInterval(()=>{elapsed++; const h=Math.floor(elapsed/3600), m=String(Math.floor((elapsed%3600)/60)).padStart(2,"0"), s=String(elapsed%60).padStart(2,"0"); document.getElementById("timer").textContent=(h>0?String(h).padStart(2,"0")+":":"")+m+":"+s;},1000); }
+function submitAll(){ stopAudio(); if(timerInt){clearInterval(timerInt); timerInt=null;}let got=0, correct=0; exam.clusters.forEach(c=>c.qs.forEach(q=>{if(answers[q]==KEY[q][0]){got+=KEY[q][1]; correct++;}}));
+ document.getElementById("examWrap").classList.remove("on"); document.getElementById("resultWrap").classList.remove("hidden");
+ const lvl=got>=80?"Giỏi":got>=60?"Khá":got>=40?"Trung bình":"Cần ôn thêm";
+ document.getElementById("totalBox").innerHTML=`<h1>${got}/100 điểm</h1><p>Đúng ${correct}/${Object.keys(KEY).length} câu • Xếp loại: <b>${lvl}</b></p>`;
+ document.getElementById("perCluster").innerHTML="<h3>Điểm từng cụm</h3><table><tr><th>Cụm</th><th>Điểm</th></tr>"+exam.clusters.map(c=>{let g=0,m=0; c.qs.forEach(q=>{m+=KEY[q][1]; if(answers[q]==KEY[q][0])g+=KEY[q][1];}); return `<tr><td>${c.label}</td><td>${g}/${m}</td></tr>`}).join("")+"</table>";
+}
+function showAllExplain(){ if(MODE==='nghe'){ document.getElementById("allExplain").innerHTML="<h3>Tất cả đáp án</h3>"+Object.keys(KEY).map(q=>{const [ans,pt]=KEY[q]; return `<div class="q"><b>Câu ${q}</b> — Đáp án ${CIRC[ans-1]} • ${pt} điểm • ${answers[q]==ans?'✅ Đúng':'❌ Sai'+(answers[q]?(' (mày chọn '+CIRC[answers[q]-1]+')'):' (chưa chọn)')}</div>`}).join(""); document.getElementById("allExplain").scrollIntoView(); return; }
+ document.getElementById("allExplain").innerHTML="<h3>Tất cả giải thích</h3>"+Object.keys(KEY).map(q=>{const [ans,pt,stem,o1,o2,o3,o4,trans,ex]=KEY[q]; const opts=[o1,o2,o3,o4]; return `<div class="q"><b>Câu ${q}</b> — Đáp án ${CIRC[ans-1]} • ${pt} điểm<div style="background:#f8fafc;padding:10px;border-radius:10px;margin-top:8px"><b>📖 Gốc:</b><br>${stem}<br><br>${opts.map((o,i)=>`${CIRC[i]} ${o}`).join("<br>")}</div>${!trans?"":`<div style="background:#eff6ff;padding:10px;border-radius:10px;margin-top:8px"><b>Dịch:</b><br>${trans}</div>`}<div class="explain"><b>Giải thích:</b><br>${ex}</div></div>`}).join(""); document.getElementById("allExplain").scrollIntoView();}
+function redo(){answers={}; save(); startExam(exam.id, MODE);}
+function backHome(){ var doing=document.getElementById("examWrap").classList.contains("on"); if(doing && Object.keys(answers).length>0 && !confirm("Đang làm dở, về trang chủ sẽ dừng đồng hồ và thoát khỏi bài làm.\nBài đã chọn vẫn được giữ, vào lại đề đó để làm tiếp.\nVề trang chủ chứ?")) return; stopAudio(); var dp2=document.getElementById('drivePlayer'); if(dp2) dp2.src=''; if(timerInt){clearInterval(timerInt); timerInt=null;} elapsed=0; document.getElementById("timer").textContent="00:00"; document.getElementById("resultWrap").classList.add("hidden"); document.getElementById("examWrap").classList.remove("on"); document.getElementById("home").style.display="block"; window.scrollTo({top:0});}
+save(); render();
+
+// CHAN VUOT XUONG REFRESH (pull-to-refresh) tren iPhone - ap dung moi muc
+(function(){
+  var startY=0, startX=0;
+  document.addEventListener('touchstart', function(e){ if(e.touches.length===1){ startY=e.touches[0].clientY; startX=e.touches[0].clientX; } }, {passive:true});
+  document.addEventListener('touchmove', function(e){
+    if(e.touches.length!==1) return; // 2 ngon = pinch zoom, khong chan
+    if(e.touches.length>1) return;
+    var dy=e.touches[0].clientY-startY;
+    if(dy<=0) return; // chi chan khi vuot xuong
+    // tim container dang cuon gan nhat
+    var el=e.target;
+    while(el && el!==document.body){
+      if(el.scrollHeight>el.clientHeight){ if(el.scrollTop>0) return; break; }
+      el=el.parentElement;
+    }
+    if(window.scrollY<=0){ e.preventDefault(); }
+  }, {passive:false});
+  // KHONG chan gesturestart - chan no se lam mat pinch zoom 2 ngon tren Safari
+})();
+</script><script>(function(){var loc=location.href.replace(/#.*$/,"");var ATTR_NAMES=["data-product-id","data-productid","data-product_id","product-id","productid","product_id","data-source-entity-id","source-entity-id","source_entity_id","data-product","data-metadata","data-meta"];var DATASET_KEYS=["productId","productid","product_id","sourceEntityId","sourceentityid","source_entity_id","product","metadata","meta"];function readProductId(value){if(typeof value!=="string"||value.length===0)return null;if(/^[0-9]{6,}$/.test(value))return value;var match=value.match(/(?:product(?:_|-)?id|source(?:_|-)?entity(?:_|-)?id)["'=:\s]+([0-9]{6,})/i);return match?match[1]:null}function extractProductId(start){for(var node=start;node&&node!==document.body;node=node.parentElement){for(var i=0;i<ATTR_NAMES.length;i++){var attrValue=node.getAttribute&&node.getAttribute(ATTR_NAMES[i]);var attrProductId=readProductId(attrValue);if(attrProductId)return attrProductId}var dataset=node.dataset||null;if(dataset){for(var j=0;j<DATASET_KEYS.length;j++){var dataValue=dataset[DATASET_KEYS[j]];var dataProductId=readProductId(dataValue);if(dataProductId)return dataProductId}}}return null}function isInlineMediaSlotElement(node){return !!(node&&node.getAttribute&&node.getAttribute("data-clippy-inline-media-slot")!==null)}function findInlineMediaSlot(start){for(var node=start;node&&node!==document.body;node=node.parentElement){if(isInlineMediaSlotElement(node))return node}return null}function readInlineMediaUrl(node){if(!node)return null;return node.getAttribute&&((node.getAttribute("data-clippy-inline-media-url")||node.getAttribute("data-url")||node.getAttribute("data_url")))||node.href||null}function stripHash(url){return String(url).replace(/#.*$/,"")}function urlsMatch(a,b){if(!a||!b)return false;try{return stripHash(new URL(a,loc).href)===stripHash(new URL(b,loc).href)}catch(_){return stripHash(a)===stripHash(b)}}function isFirstPartyReelUrl(value){try{var url=new URL(value,loc);if(url.protocol!=="https:")return false;var host=url.hostname.toLowerCase();var supported=host==="instagram.com"||host.endsWith(".instagram.com")||host==="facebook.com"||host.endsWith(".facebook.com");return supported&&/\/reels?\//i.test(url.pathname)}catch(_){return false}}function isInlineMediaUrlClick(node,href){var slot=findInlineMediaSlot(node);if(!slot)return false;var slotUrl=readInlineMediaUrl(slot);if(slotUrl)return urlsMatch(href,slotUrl);return isFirstPartyReelUrl(href)}function findDataHref(start){for(var node=start;node&&node!==document.body;node=node.parentElement){if(node.getAttribute){var href=node.getAttribute("data-href")||node.getAttribute("data-url");if(href)return{href:href,node:node}}}return null}var nativeOpen=window.open;window.open=function(url){if(parent!==window&&typeof url==="string"&&/^https?:\/\//.test(url)){parent.postMessage({type:"ecto:usercontent-link-click",href:url},"*");return null}return nativeOpen?nativeOpen.apply(window,arguments):null};document.addEventListener("click",function(e){var target=e.target instanceof Element?e.target:null;if(!target)return;if(parent===window)return;var a=target.closest?target.closest("a[href]"):null;if(a&&a.href&&/^https?:\/\//.test(a.href)&&a.href.replace(/#.*$/,"")!==loc){if(isInlineMediaUrlClick(a,a.href))return;var productId=extractProductId(target)||extractProductId(a);if(productId){e.preventDefault();parent.postMessage({type:"ecto-artifact-link-click",productId:productId},"*");return}e.preventDefault();parent.postMessage({type:"ecto:usercontent-link-click",href:a.href},"*");return}var dataHref=findDataHref(target);if(dataHref&&/^https?:\/\//.test(dataHref.href)&&dataHref.href.replace(/#.*$/,"")!==loc){if(isInlineMediaUrlClick(dataHref.node,dataHref.href))return;e.preventDefault();parent.postMessage({type:"ecto:usercontent-link-click",href:dataHref.href},"*")}},true)})();</script><script>(function(){var FOCUS_TYPE="ecto:artifact-focus-request";var CLOSE_TYPE="ecto:artifact-close-request";function focusArtifactDocument(){var body=document.body;if(!body)return;try{window.focus();}catch(e){}if(!body.hasAttribute("tabindex"))body.setAttribute("tabindex","-1");try{body.focus({preventScroll:true});}catch(e){try{body.focus();}catch(e2){}}}window.addEventListener("message",function(event){if(event.source!==window.parent)return;var data=event.data;if(!data||typeof data!=="object"||data.type!==FOCUS_TYPE)return;if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",focusArtifactDocument,{once:true});return;}focusArtifactDocument();});window.addEventListener("keydown",function(event){if(event.key!=="Escape")return;window.setTimeout(function(){if(event.defaultPrevented)return;window.parent.postMessage({type:CLOSE_TYPE},"*");},0);});})();</script><script>(function(){var loc=location.href.replace(/#.*$/,"");var ATTR_NAMES=["data-product-id","data-productid","data-product_id","product-id","productid","product_id","data-source-entity-id","source-entity-id","source_entity_id","data-product","data-metadata","data-meta"];var DATASET_KEYS=["productId","productid","product_id","sourceEntityId","sourceentityid","source_entity_id","product","metadata","meta"];function readProductId(value){if(typeof value!=="string"||value.length===0)return null;if(/^[0-9]{6,}$/.test(value))return value;var match=value.match(/(?:product(?:_|-)?id|source(?:_|-)?entity(?:_|-)?id)["'=:\s]+([0-9]{6,})/i);return match?match[1]:null}function extractProductId(start){for(var node=start;node&&node!==document.body;node=node.parentElement){for(var i=0;i<ATTR_NAMES.length;i++){var attrValue=node.getAttribute&&node.getAttribute(ATTR_NAMES[i]);var attrProductId=readProductId(attrValue);if(attrProductId)return attrProductId}var dataset=node.dataset||null;if(dataset){for(var j=0;j<DATASET_KEYS.length;j++){var dataValue=dataset[DATASET_KEYS[j]];var dataProductId=readProductId(dataValue);if(dataProductId)return dataProductId}}}return null}function isInlineMediaSlotElement(node){return !!(node&&node.getAttribute&&node.getAttribute("data-clippy-inline-media-slot")!==null)}function findInlineMediaSlot(start){for(var node=start;node&&node!==document.body;node=node.parentElement){if(isInlineMediaSlotElement(node))return node}return null}function readInlineMediaUrl(node){if(!node)return null;return node.getAttribute&&((node.getAttribute("data-clippy-inline-media-url")||node.getAttribute("data-url")||node.getAttribute("data_url")))||node.href||null}function stripHash(url){return String(url).replace(/#.*$/,"")}function urlsMatch(a,b){if(!a||!b)return false;try{return stripHash(new URL(a,loc).href)===stripHash(new URL(b,loc).href)}catch(_){return stripHash(a)===stripHash(b)}}function isFirstPartyReelUrl(value){try{var url=new URL(value,loc);if(url.protocol!=="https:")return false;var host=url.hostname.toLowerCase();var supported=host==="instagram.com"||host.endsWith(".instagram.com")||host==="facebook.com"||host.endsWith(".facebook.com");return supported&&/\/reels?\//i.test(url.pathname)}catch(_){return false}}function isInlineMediaUrlClick(node,href){var slot=findInlineMediaSlot(node);if(!slot)return false;var slotUrl=readInlineMediaUrl(slot);if(slotUrl)return urlsMatch(href,slotUrl);return isFirstPartyReelUrl(href)}function findDataHref(start){for(var node=start;node&&node!==document.body;node=node.parentElement){if(node.getAttribute){var href=node.getAttribute("data-href")||node.getAttribute("data-url");if(href)return{href:href,node:node}}}return null}var nativeOpen=window.open;window.open=function(url){if(parent!==window&&typeof url==="string"&&/^https?:\/\//.test(url)){parent.postMessage({type:"ecto:usercontent-link-click",href:url},"*");return null}return nativeOpen?nativeOpen.apply(window,arguments):null};document.addEventListener("click",function(e){var target=e.target instanceof Element?e.target:null;if(!target)return;if(parent===window)return;var a=target.closest?target.closest("a[href]"):null;if(a&&a.href&&/^https?:\/\//.test(a.href)&&a.href.replace(/#.*$/,"")!==loc){if(isInlineMediaUrlClick(a,a.href))return;var productId=extractProductId(target)||extractProductId(a);if(productId){e.preventDefault();parent.postMessage({type:"ecto-artifact-link-click",productId:productId},"*");return}e.preventDefault();parent.postMessage({type:"ecto:usercontent-link-click",href:a.href},"*");return}var dataHref=findDataHref(target);if(dataHref&&/^https?:\/\//.test(dataHref.href)&&dataHref.href.replace(/#.*$/,"")!==loc){if(isInlineMediaUrlClick(dataHref.node,dataHref.href))return;e.preventDefault();parent.postMessage({type:"ecto:usercontent-link-click",href:dataHref.href},"*")}},true)})();</script><script>(function(){var FOCUS_TYPE="ecto:artifact-focus-request";var CLOSE_TYPE="ecto:artifact-close-request";function focusArtifactDocument(){var body=document.body;if(!body)return;try{window.focus();}catch(e){}if(!body.hasAttribute("tabindex"))body.setAttribute("tabindex","-1");try{body.focus({preventScroll:true});}catch(e){try{body.focus();}catch(e2){}}}window.addEventListener("message",function(event){if(event.source!==window.parent)return;var data=event.data;if(!data||typeof data!=="object"||data.type!==FOCUS_TYPE)return;if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",focusArtifactDocument,{once:true});return;}focusArtifactDocument();});window.addEventListener("keydown",function(event){if(event.key!=="Escape")return;window.setTimeout(function(){if(event.defaultPrevented)return;window.parent.postMessage({type:CLOSE_TYPE},"*");},0);});})();</script><script>(function(){var loc=location.href.replace(/#.*$/,"");var ATTR_NAMES=["data-product-id","data-productid","data-product_id","product-id","productid","product_id","data-source-entity-id","source-entity-id","source_entity_id","data-product","data-metadata","data-meta"];var DATASET_KEYS=["productId","productid","product_id","sourceEntityId","sourceentityid","source_entity_id","product","metadata","meta"];function readProductId(value){if(typeof value!=="string"||value.length===0)return null;if(/^[0-9]{6,}$/.test(value))return value;var match=value.match(/(?:product(?:_|-)?id|source(?:_|-)?entity(?:_|-)?id)["'=:\s]+([0-9]{6,})/i);return match?match[1]:null}function extractProductId(start){for(var node=start;node&&node!==document.body;node=node.parentElement){for(var i=0;i<ATTR_NAMES.length;i++){var attrValue=node.getAttribute&&node.getAttribute(ATTR_NAMES[i]);var attrProductId=readProductId(attrValue);if(attrProductId)return attrProductId}var dataset=node.dataset||null;if(dataset){for(var j=0;j<DATASET_KEYS.length;j++){var dataValue=dataset[DATASET_KEYS[j]];var dataProductId=readProductId(dataValue);if(dataProductId)return dataProductId}}}return null}function isInlineMediaSlotElement(node){return !!(node&&node.getAttribute&&node.getAttribute("data-clippy-inline-media-slot")!==null)}function findInlineMediaSlot(start){for(var node=start;node&&node!==document.body;node=node.parentElement){if(isInlineMediaSlotElement(node))return node}return null}function readInlineMediaUrl(node){if(!node)return null;return node.getAttribute&&((node.getAttribute("data-clippy-inline-media-url")||node.getAttribute("data-url")||node.getAttribute("data_url")))||node.href||null}function stripHash(url){return String(url).replace(/#.*$/,"")}function urlsMatch(a,b){if(!a||!b)return false;try{return stripHash(new URL(a,loc).href)===stripHash(new URL(b,loc).href)}catch(_){return stripHash(a)===stripHash(b)}}function isFirstPartyReelUrl(value){try{var url=new URL(value,loc);if(url.protocol!=="https:")return false;var host=url.hostname.toLowerCase();var supported=host==="instagram.com"||host.endsWith(".instagram.com")||host==="facebook.com"||host.endsWith(".facebook.com");return supported&&/\/reels?\//i.test(url.pathname)}catch(_){return false}}function isInlineMediaUrlClick(node,href){var slot=findInlineMediaSlot(node);if(!slot)return false;var slotUrl=readInlineMediaUrl(slot);if(slotUrl)return urlsMatch(href,slotUrl);return isFirstPartyReelUrl(href)}function findDataHref(start){for(var node=start;node&&node!==document.body;node=node.parentElement){if(node.getAttribute){var href=node.getAttribute("data-href")||node.getAttribute("data-url");if(href)return{href:href,node:node}}}return null}var nativeOpen=window.open;window.open=function(url){if(parent!==window&&typeof url==="string"&&/^https?:\/\//.test(url)){parent.postMessage({type:"ecto:usercontent-link-click",href:url},"*");return null}return nativeOpen?nativeOpen.apply(window,arguments):null};document.addEventListener("click",function(e){var target=e.target instanceof Element?e.target:null;if(!target)return;if(parent===window)return;var a=target.closest?target.closest("a[href]"):null;if(a&&a.href&&/^https?:\/\//.test(a.href)&&a.href.replace(/#.*$/,"")!==loc){if(isInlineMediaUrlClick(a,a.href))return;var productId=extractProductId(target)||extractProductId(a);if(productId){e.preventDefault();parent.postMessage({type:"ecto-artifact-link-click",productId:productId},"*");return}e.preventDefault();parent.postMessage({type:"ecto:usercontent-link-click",href:a.href},"*");return}var dataHref=findDataHref(target);if(dataHref&&/^https?:\/\//.test(dataHref.href)&&dataHref.href.replace(/#.*$/,"")!==loc){if(isInlineMediaUrlClick(dataHref.node,dataHref.href))return;e.preventDefault();parent.postMessage({type:"ecto:usercontent-link-click",href:dataHref.href},"*")}},true)})();</script><script>(function(){var FOCUS_TYPE="ecto:artifact-focus-request";var CLOSE_TYPE="ecto:artifact-close-request";function focusArtifactDocument(){var body=document.body;if(!body)return;try{window.focus();}catch(e){}if(!body.hasAttribute("tabindex"))body.setAttribute("tabindex","-1");try{body.focus({preventScroll:true});}catch(e){try{body.focus();}catch(e2){}}}window.addEventListener("message",function(event){if(event.source!==window.parent)return;var data=event.data;if(!data||typeof data!=="object"||data.type!==FOCUS_TYPE)return;if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",focusArtifactDocument,{once:true});return;}focusArtifactDocument();});window.addEventListener("keydown",function(event){if(event.key!=="Escape")return;window.setTimeout(function(){if(event.defaultPrevented)return;window.parent.postMessage({type:CLOSE_TYPE},"*");},0);});})();</script><script>(function(){var loc=location.href.replace(/#.*$/,"");var ATTR_NAMES=["data-product-id","data-productid","data-product_id","product-id","productid","product_id","data-source-entity-id","source-entity-id","source_entity_id","data-product","data-metadata","data-meta"];var DATASET_KEYS=["productId","productid","product_id","sourceEntityId","sourceentityid","source_entity_id","product","metadata","meta"];function readProductId(value){if(typeof value!=="string"||value.length===0)return null;if(/^[0-9]{6,}$/.test(value))return value;var match=value.match(/(?:product(?:_|-)?id|source(?:_|-)?entity(?:_|-)?id)["'=:\s]+([0-9]{6,})/i);return match?match[1]:null}function extractProductId(start){for(var node=start;node&&node!==document.body;node=node.parentElement){for(var i=0;i<ATTR_NAMES.length;i++){var attrValue=node.getAttribute&&node.getAttribute(ATTR_NAMES[i]);var attrProductId=readProductId(attrValue);if(attrProductId)return attrProductId}var dataset=node.dataset||null;if(dataset){for(var j=0;j<DATASET_KEYS.length;j++){var dataValue=dataset[DATASET_KEYS[j]];var dataProductId=readProductId(dataValue);if(dataProductId)return dataProductId}}}return null}function isInlineMediaSlotElement(node){return !!(node&&node.getAttribute&&node.getAttribute("data-clippy-inline-media-slot")!==null)}function findInlineMediaSlot(start){for(var node=start;node&&node!==document.body;node=node.parentElement){if(isInlineMediaSlotElement(node))return node}return null}function readInlineMediaUrl(node){if(!node)return null;return node.getAttribute&&((node.getAttribute("data-clippy-inline-media-url")||node.getAttribute("data-url")||node.getAttribute("data_url")))||node.href||null}function stripHash(url){return String(url).replace(/#.*$/,"")}function urlsMatch(a,b){if(!a||!b)return false;try{return stripHash(new URL(a,loc).href)===stripHash(new URL(b,loc).href)}catch(_){return stripHash(a)===stripHash(b)}}function isFirstPartyReelUrl(value){try{var url=new URL(value,loc);if(url.protocol!=="https:")return false;var host=url.hostname.toLowerCase();var supported=host==="instagram.com"||host.endsWith(".instagram.com")||host==="facebook.com"||host.endsWith(".facebook.com");return supported&&/\/reels?\//i.test(url.pathname)}catch(_){return false}}function isInlineMediaUrlClick(node,href){var slot=findInlineMediaSlot(node);if(!slot)return false;var slotUrl=readInlineMediaUrl(slot);if(slotUrl)return urlsMatch(href,slotUrl);return isFirstPartyReelUrl(href)}function findDataHref(start){for(var node=start;node&&node!==document.body;node=node.parentElement){if(node.getAttribute){var href=node.getAttribute("data-href")||node.getAttribute("data-url");if(href)return{href:href,node:node}}}return null}var nativeOpen=window.open;window.open=function(url){if(parent!==window&&typeof url==="string"&&/^https?:\/\//.test(url)){parent.postMessage({type:"ecto:usercontent-link-click",href:url},"*");return null}return nativeOpen?nativeOpen.apply(window,arguments):null};document.addEventListener("click",function(e){var target=e.target instanceof Element?e.target:null;if(!target)return;if(parent===window)return;var a=target.closest?target.closest("a[href]"):null;if(a&&a.href&&/^https?:\/\//.test(a.href)&&a.href.replace(/#.*$/,"")!==loc){if(isInlineMediaUrlClick(a,a.href))return;var productId=extractProductId(target)||extractProductId(a);if(productId){e.preventDefault();parent.postMessage({type:"ecto-artifact-link-click",productId:productId},"*");return}e.preventDefault();parent.postMessage({type:"ecto:usercontent-link-click",href:a.href},"*");return}var dataHref=findDataHref(target);if(dataHref&&/^https?:\/\//.test(dataHref.href)&&dataHref.href.replace(/#.*$/,"")!==loc){if(isInlineMediaUrlClick(dataHref.node,dataHref.href))return;e.preventDefault();parent.postMessage({type:"ecto:usercontent-link-click",href:dataHref.href},"*")}},true)})();</script><script>(function(){var FOCUS_TYPE="ecto:artifact-focus-request";var CLOSE_TYPE="ecto:artifact-close-request";function focusArtifactDocument(){var body=document.body;if(!body)return;try{window.focus();}catch(e){}if(!body.hasAttribute("tabindex"))body.setAttribute("tabindex","-1");try{body.focus({preventScroll:true});}catch(e){try{body.focus();}catch(e2){}}}window.addEventListener("message",function(event){if(event.source!==window.parent)return;var data=event.data;if(!data||typeof data!=="object"||data.type!==FOCUS_TYPE)return;if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",focusArtifactDocument,{once:true});return;}focusArtifactDocument();});window.addEventListener("keydown",function(event){if(event.key!=="Escape")return;window.setTimeout(function(){if(event.defaultPrevented)return;window.parent.postMessage({type:CLOSE_TYPE},"*");},0);});})();</script><script>(function(){var loc=location.href.replace(/#.*$/,"");var ATTR_NAMES=["data-product-id","data-productid","data-product_id","product-id","productid","product_id","data-source-entity-id","source-entity-id","source_entity_id","data-product","data-metadata","data-meta"];var DATASET_KEYS=["productId","productid","product_id","sourceEntityId","sourceentityid","source_entity_id","product","metadata","meta"];function readProductId(value){if(typeof value!=="string"||value.length===0)return null;if(/^[0-9]{6,}$/.test(value))return value;var match=value.match(/(?:product(?:_|-)?id|source(?:_|-)?entity(?:_|-)?id)["'=:\s]+([0-9]{6,})/i);return match?match[1]:null}function extractProductId(start){for(var node=start;node&&node!==document.body;node=node.parentElement){for(var i=0;i<ATTR_NAMES.length;i++){var attrValue=node.getAttribute&&node.getAttribute(ATTR_NAMES[i]);var attrProductId=readProductId(attrValue);if(attrProductId)return attrProductId}var dataset=node.dataset||null;if(dataset){for(var j=0;j<DATASET_KEYS.length;j++){var dataValue=dataset[DATASET_KEYS[j]];var dataProductId=readProductId(dataValue);if(dataProductId)return dataProductId}}}return null}function isInlineMediaSlotElement(node){return !!(node&&node.getAttribute&&node.getAttribute("data-clippy-inline-media-slot")!==null)}function findInlineMediaSlot(start){for(var node=start;node&&node!==document.body;node=node.parentElement){if(isInlineMediaSlotElement(node))return node}return null}function readInlineMediaUrl(node){if(!node)return null;return node.getAttribute&&((node.getAttribute("data-clippy-inline-media-url")||node.getAttribute("data-url")||node.getAttribute("data_url")))||node.href||null}function stripHash(url){return String(url).replace(/#.*$/,"")}function urlsMatch(a,b){if(!a||!b)return false;try{return stripHash(new URL(a,loc).href)===stripHash(new URL(b,loc).href)}catch(_){return stripHash(a)===stripHash(b)}}function isFirstPartyReelUrl(value){try{var url=new URL(value,loc);if(url.protocol!=="https:")return false;var host=url.hostname.toLowerCase();var supported=host==="instagram.com"||host.endsWith(".instagram.com")||host==="facebook.com"||host.endsWith(".facebook.com");return supported&&/\/reels?\//i.test(url.pathname)}catch(_){return false}}function isInlineMediaUrlClick(node,href){var slot=findInlineMediaSlot(node);if(!slot)return false;var slotUrl=readInlineMediaUrl(slot);if(slotUrl)return urlsMatch(href,slotUrl);return isFirstPartyReelUrl(href)}function findDataHref(start){for(var node=start;node&&node!==document.body;node=node.parentElement){if(node.getAttribute){var href=node.getAttribute("data-href")||node.getAttribute("data-url");if(href)return{href:href,node:node}}}return null}var nativeOpen=window.open;window.open=function(url){if(parent!==window&&typeof url==="string"&&/^https?:\/\//.test(url)){parent.postMessage({type:"ecto:usercontent-link-click",href:url},"*");return null}return nativeOpen?nativeOpen.apply(window,arguments):null};document.addEventListener("click",function(e){var target=e.target instanceof Element?e.target:null;if(!target)return;if(parent===window)return;var a=target.closest?target.closest("a[href]"):null;if(a&&a.href&&/^https?:\/\//.test(a.href)&&a.href.replace(/#.*$/,"")!==loc){if(isInlineMediaUrlClick(a,a.href))return;var productId=extractProductId(target)||extractProductId(a);if(productId){e.preventDefault();parent.postMessage({type:"ecto-artifact-link-click",productId:productId},"*");return}e.preventDefault();parent.postMessage({type:"ecto:usercontent-link-click",href:a.href},"*");return}var dataHref=findDataHref(target);if(dataHref&&/^https?:\/\//.test(dataHref.href)&&dataHref.href.replace(/#.*$/,"")!==loc){if(isInlineMediaUrlClick(dataHref.node,dataHref.href))return;e.preventDefault();parent.postMessage({type:"ecto:usercontent-link-click",href:dataHref.href},"*")}},true)})();</script><script>(function(){var FOCUS_TYPE="ecto:artifact-focus-request";var CLOSE_TYPE="ecto:artifact-close-request";function focusArtifactDocument(){var body=document.body;if(!body)return;try{window.focus();}catch(e){}if(!body.hasAttribute("tabindex"))body.setAttribute("tabindex","-1");try{body.focus({preventScroll:true});}catch(e){try{body.focus();}catch(e2){}}}window.addEventListener("message",function(event){if(event.source!==window.parent)return;var data=event.data;if(!data||typeof data!=="object"||data.type!==FOCUS_TYPE)return;if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",focusArtifactDocument,{once:true});return;}focusArtifactDocument();});window.addEventListener("keydown",function(event){if(event.key!=="Escape")return;window.setTimeout(function(){if(event.defaultPrevented)return;window.parent.postMessage({type:CLOSE_TYPE},"*");},0);});})();</script></body></html>
